@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solwing — Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Oxanium:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #0A0D14;
+      color: #E2E8F0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #111827;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    }
+    h1 {
+      font-family: 'Oxanium', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      color: #38BDF8;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 999px;
+      padding: 3px 12px;
+      margin-bottom: 24px;
+      font-weight: 600;
+    }
+    h2 {
+      font-family: 'Oxanium', sans-serif;
+      font-size: 18px;
+      color: #38BDF8;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      padding-bottom: 6px;
+    }
+    p, ul {
+      font-size: 14.5px;
+      color: #94A3B8;
+      margin-bottom: 14px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 10px 14px;
+      text-align: left;
+    }
+    th { background: rgba(255, 255, 255, 0.04); color: #F8FAFC; }
+    td { color: #94A3B8; }
+    a { color: #38BDF8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 12.5px;
+      color: #64748B;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy for Solwing</h1>
+    <div class="badge">Effective Date: November 26, 2026 • Version 1.0.0</div>
+
+    <p>This Privacy Policy describes how <strong>Solwing</strong> ("the Game", "we", "our") handles user information when you play our 3D solar plane horizon racer on mobile devices and the web. We respect your privacy and enforce transparent, minimal data practices.</p>
+
+    <h2>1. Offline Play & Zero Account Requirement</h2>
+    <p>Solwing is fully functional offline. Players can fly solo runs, dodge procedural monoliths, collect energy power-ups, and enjoy all game features without creating an account, registering an email, or providing any personally identifiable information (PII).</p>
+
+    <h2>2. Information Stored Locally on Your Device</h2>
+    <p>All primary player progression and settings are saved locally on your device via standard client storage:</p>
+    <ul>
+      <li>High scores, longest distance survived, and unlocked achievements.</li>
+      <li>Custom solar glider selections and cosmetic preferences.</li>
+      <li>Audio volume, sensitivity, and graphics quality configurations.</li>
+    </ul>
+
+    <h2>3. Real-Time Multiplayer Telemetry (Supabase)</h2>
+    <p>When participating in optional live room races or global leaderboards:</p>
+    <ul>
+      <li><strong>Telemetry Data:</strong> Anonymous player callsign (e.g. <code>Pilot_492</code>), flight coordinates <code>(X, Y, Z, speed)</code> for position synchronization, and final numerical scores.</li>
+      <li><strong>Non-Collection:</strong> We do NOT collect phone numbers, contacts, device IMEI, photos, microphone audio, camera data, or exact physical GPS coordinates.</li>
+      <li>All network communication is encrypted via TLS 1.3 / WSS WebSockets and ephemeral session data is cleared upon disconnect.</li>
+    </ul>
+
+    <h2>4. Application Permissions</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Usage</th>
+          <th>Sensitive?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>android.permission.INTERNET</code></td>
+          <td>Live multiplayer synchronization & score submission</td>
+          <td>No</td>
+        </tr>
+        <tr>
+          <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
+          <td>Checks connectivity before establishing room sessions</td>
+          <td>No</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5. Children's Privacy (COPPA)</h2>
+    <p>Solwing is designed for a general audience of all ages. We do not knowingly solicit or collect personal information from children under 13.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>For any questions or data inquiries regarding this policy, contact us at: <a href="mailto:cozybitsksr@gmail.com">cozybitsksr@gmail.com</a>.</p>
+
+    <div class="footer">
+      CozyBitsKsr • Package ID: <code>com.cozybitsksr.solwing</code>
+    </div>
+  </div>
+</body>
+</html>
